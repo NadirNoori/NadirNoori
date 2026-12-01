@@ -53,7 +53,7 @@
 | Project | Description | Tech |
 | :-- | :-- | :-- |
 | 🌐 [**Portfolio-Web**](https://github.com/NadirNoori/Portfolio-Web) | My personal portfolio website ([live](https://nadirnoori.github.io/Portfolio-Web/)) | HTML, CSS, JS |
-| 🍔 [**Food-order-system**](https://github.com/NadirNoori/Food-order-system) | Food ordering system with a clean, responsive UI | HTML, CSS |
+| 🍔 [**Nappa-s-Tasty-food**]([https://github.com/NadirNoori/Food-order-system](https://github.com/NadirNoori/Nappa-s-Tasty-food)) | Food ordering system with a clean, responsive UI | HTML, CSS |
 
 ## 📫 Let's Connect
 
