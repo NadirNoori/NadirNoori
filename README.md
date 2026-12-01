@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Nadir%20Noori%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20•%20Java%20•%20Web%20•%20Android&descSize=18&descAlignY=60" alt="header" />
 
@@ -43,17 +43,18 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NadirNoori&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NadirNoori&layout=compact&theme=tokyonight&hide_border=true" alt="top langs" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=NadirNoori&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NadirNoori&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech |
-| :-- | :-- | :-- |
-| 🌐 [**Portfolio-Web**](https://github.com/NadirNoori/Portfolio-Web) | My personal portfolio website ([live](https://nadirnoori.github.io/Portfolio-Web/)) | HTML, CSS, JS |
-| 🍔 [**Nappa-s-Tasty-food**]([https://github.com/NadirNoori/Food-order-system](https://github.com/NadirNoori/Nappa-s-Tasty-food)) | Food ordering system with a clean, responsive UI | HTML, CSS |
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| 🌐 [**Portfolio-Web**](https://github.com/NadirNoori/Portfolio-Web) | My personal portfolio website ([Live Demo](https://nadirnoori.github.io/Portfolio-Web/)) | HTML, CSS, JavaScript |
+| 🍔 [**Nappa's Tasty Food**](https://github.com/NadirNoori/Nappa-s-Tasty-food) | Online food ordering system with food browsing, ordering and admin dashboard | PHP, MySQL, HTML, CSS, JavaScript, Bootstrap |
 
 ## 📫 Let's Connect
 
