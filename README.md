@@ -24,4 +24,4 @@
 
 <a href="https://github.com/nadirnoori">GitHub</a> · <a href="https://nadirnoori.github.io/Portfolio-Web/">Website</a> · <a href="https://x.com/nadirnoori10">X</a>
 
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nadirnoori">GitSkins</a></sub>
+
