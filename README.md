@@ -22,6 +22,4 @@
   <img src="https://www.gitskins.com/api/section/pet-log?username=nadirnoori&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<a href="https://github.com/nadirnoori">GitHub</a> · <a href="https://nadirnoori.github.io/Portfolio-Web/">Website</a> · <a href="https://x.com/nadirnoori10">X</a>
-
-
+<a href="https://github.com/nadirnoori">GitHub</a> · <a href="https://nadirnoori.github.io/Portfolio-Web/">Website</a> 
